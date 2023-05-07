@@ -1,0 +1,1 @@
+[nginx로 어플리케이션 배포하기](https://velog.io/@ppoii0961/EC2-nginx-%EC%9B%B9%EC%84%9C%EB%B2%84-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%84%9C-%EC%96%B4%ED%94%8C-%EB%B0%B0%ED%8F%AC)
